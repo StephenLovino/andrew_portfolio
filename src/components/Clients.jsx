@@ -8,6 +8,7 @@ import {
   Orbit,
   Rocket,
   Shapes,
+  Triangle,
 } from "lucide-react";
 
 const CLIENTS = [
